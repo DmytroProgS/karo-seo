@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Platzhalterbild">
+  <rect width="800" height="600" fill="#f0f0f2"/>
+  <g fill="none" stroke="#c9c9d0" stroke-width="10" stroke-linejoin="round">
+    <rect x="290" y="230" width="220" height="150" rx="14"/>
+    <path d="M330 230l24-32h92l24 32"/>
+  </g>
+  <circle cx="400" cy="308" r="44" fill="none" stroke="#c9c9d0" stroke-width="10"/>
+  <text x="400" y="440" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="30" fill="#9b9ba4">Bild folgt</text>
+  <text x="400" y="480" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="20" fill="#b6b6bd">images/ … .jpg einfügen</text>
+</svg>
